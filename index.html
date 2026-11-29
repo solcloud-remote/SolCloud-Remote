@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="SolCloud personal cloud phone dashboard">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<title>SolCloud</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">S</div><div><b>SolCloud</b><small>Personal Cloud Phone</small></div></div>
+  <span class="pill"><i></i> DEMO MODE</span>
+</header>
+<main>
+  <section class="welcome">
+    <p class="eyebrow">YOUR REMOTE DEVICE</p>
+    <h1>Cloud phone,<br><span>under your control.</span></h1>
+    <p class="muted">A lightweight control panel for your Android cloud session.</p>
+  </section>
+  <section class="device card">
+    <div class="device-head"><div><span class="muted tiny">DEVICE STATUS</span><h2 id="statusTitle">Not connected</h2></div><span class="status-dot" id="statusDot"></span></div>
+    <div class="screen">
+      <div class="phone-icon">▯</div>
+      <b id="screenTitle">No Android host connected</b>
+      <p id="screenDesc">Connect a compatible host to enable live screen and touch control.</p>
+    </div>
+    <div class="stats">
+      <div><small>SESSION</small><b id="sessionTime">—</b></div>
+      <div><small>UPTIME</small><b id="uptime">—</b></div>
+      <div><small>MODE</small><b>Demo</b></div>
+    </div>
+    <div class="actions">
+      <button class="primary" id="connectBtn">Try demo connection</button>
+      <button class="secondary" id="disconnectBtn" disabled>Disconnect</button>
+    </div>
+    <p class="notice" id="notice">Demo mode only — no Android device or Roblox session is running.</p>
+  </section>
+  <section class="grid">
+    <article class="card feature"><div class="feature-icon">▣</div><h3>Remote screen</h3><p>WebRTC video streaming will be connected in a later milestone.</p><span class="tag">Planned</span></article>
+    <article class="card feature"><div class="feature-icon">⌖</div><h3>Touch control</h3><p>Secure touch and keyboard relay to the remote Android device.</p><span class="tag">Planned</span></article>
+    <article class="card feature"><div class="feature-icon">◷</div><h3>AFK monitor</h3><p>Monitor host connectivity and session uptime, not game automation.</p><span class="tag">Planned</span></article>
+    <article class="card feature"><div class="feature-icon">⚙</div><h3>Host settings</h3><p>Configure a trusted host endpoint after the server is deployed.</p><span class="tag">Planned</span></article>
+  </section>
+  <footer>SolCloud starter · Built for mobile · Never share your Roblox password or session cookie.</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
