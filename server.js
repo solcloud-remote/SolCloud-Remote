@@ -1,3 +1,4 @@
+
 const http = require("http");
 
 const PORT = process.env.PORT || 3000;
@@ -23,11 +24,16 @@ const server = http.createServer((req, res) => {
     return res.end();
   }
 
-  if (req.url === "/" || req.url === "/health") {
+  if (
+    req.url === "/" ||
+    req.url === "/health" ||
+    req.url === "/api/health"
+  ) {
     return sendJson(res, 200, {
       service: "SolCloud Backend",
       status: "online",
-      message: "Backend API is running. No Android host is connected yet.",
+      host: "disconnected",
+      message: "SolCloud API is working!",
       uptimeSeconds: Math.floor((Date.now() - startedAt) / 1000),
       timestamp: new Date().toISOString()
     });
@@ -44,7 +50,7 @@ const server = http.createServer((req, res) => {
 
   return sendJson(res, 404, {
     error: "Not found",
-    availableRoutes: ["/health", "/api/status"]
+    availableRoutes: ["/health", "/api/health", "/api/status"]
   });
 });
 
